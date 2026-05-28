@@ -2,7 +2,7 @@
 
 **Last updated: April 20, 2026**
 
-Pyrmeo ("we", "our", "us") operates the Rekal mobile application ("the App"). This Privacy Policy explains how we collect, use, and protect your information when you use our App.
+Pyrmeo ("we", "our", "us") operates the Memoniq mobile application ("the App"). This Privacy Policy explains how we collect, use, and protect your information when you use our App.
 
 ## Information We Collect
 
